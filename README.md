@@ -56,7 +56,7 @@ This project implements a temperature monitoring system using an Arduino Uno and
 - `Video/Temperature_Monitoring.mp4` – Simulation demonstration.
 
 ## Simulation
-TinkerCAD Simulation Link: [Add your TinkerCAD project link here]
+TinkerCAD Simulation Link: [https://www.tinkercad.com/things/aRPdfxWDKE2-temperature-monitoring]
 
 ## Project Outcome
 Successfully developed a temperature monitoring system that measures temperature, displays real-time readings, and provides visual temperature-level indications using LEDs.
