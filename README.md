@@ -61,3 +61,4 @@ TinkerCAD Simulation Link: [https://www.tinkercad.com/things/aRPdfxWDKE2-tempera
 ## Project Outcome
 Successfully developed a temperature monitoring system that measures temperature, displays real-time readings, and provides visual temperature-level indications using LEDs.
 
+Programming Language: Arduino C++
