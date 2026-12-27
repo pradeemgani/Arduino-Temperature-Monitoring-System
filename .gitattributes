@@ -1,3 +1,3 @@
-*.ino linguist-language=C++
+temperature_monitoring.ino linguist-language=C++
 *.mp4 linguist-detectable=false
 *.png linguist-detectable=false
